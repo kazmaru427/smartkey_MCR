@@ -1,0 +1,8 @@
+.env*
+secrets.h
+__pycache__/
+.venv/
+build/
+*.exe
+*.so
+*.dll
